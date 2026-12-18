@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مكياج ديور | الرئيسية</title>
+  <meta name="description" content="موقع مكياج ديور في شارع أربعين: منتجات الوجه والخدود والشفاه">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">تخطي إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="logo" href="index.html">مكياج ديور</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">القائمة</button>
+      <nav aria-label="القائمة الرئيسية">
+        <ul class="nav-list" id="menu">
+          <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>مكياج ديور في شارع أربعين</h1>
+          <p>منتجات ديور للوجه والخدود والشفاه في مكان واحد. شوفي الألوان، وتواصلي ويانا لتختاري اللي يناسبج.</p>
+          <a class="btn" href="#products">شوفي المنتجات</a>
+        </div>
+        <img class="hero-img" src="images/cushion-stripes.jpg" alt="كوشن ديور بغطاء مخطط أزرق وأبيض" width="400" height="500">
+      </div>
+    </section>
+
+    <section class="highlights">
+      <div class="container">
+        <h2>أقسامنا</h2>
+        <ul class="cards">
+          <li><h3>الوجه</h3><p>كوشن، فاونديشن، كونسيلر وبودرة.</p></li>
+          <li><h3>الخدود</h3><p>بلاشر وبرونزر وستيك ملوّن.</p></li>
+          <li><h3>الشفاه</h3><p>روج، تنت، ملمّع وزيت وباوم.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="catalog" id="products">
+      <div class="container">
+        <h2>المنتجات</h2>
+        <div class="filters" role="group" aria-label="فلترة المنتجات">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">الكل</button>
+          <button class="filter-btn" type="button" data-filter="face" aria-pressed="false">الوجه</button>
+          <button class="filter-btn" type="button" data-filter="cheeks" aria-pressed="false">الخدود</button>
+          <button class="filter-btn" type="button" data-filter="lips" aria-pressed="false">الشفاه</button>
+        </div>
+        <ul class="grid">
+          <li class="product" data-category="face">
+            <img src="images/cushion-stripes.jpg" alt="كوشن ديور المخطط من ديور" width="400" height="500" loading="lazy">
+            <h3>كوشن ديور المخطط</h3>
+            <p>كوشن بغطاء بنقشة مخططة</p>
+          </li>
+          <li class="product" data-category="face">
+            <img src="images/concealer.jpg" alt="كونسيلر Forever Skin Correct من ديور" width="400" height="500" loading="lazy">
+            <h3>كونسيلر Forever Skin Correct</h3>
+            <p>لتغطية الهالات والعيوب</p>
+          </li>
+          <li class="product" data-category="face">
+            <img src="images/foundation-small.jpg" alt="كريم أساس سائل من ديور" width="400" height="500" loading="lazy">
+            <h3>كريم أساس سائل</h3>
+            <p>عبوة صغيرة سهلة الحمل</p>
+          </li>
+          <li class="product" data-category="face">
+            <img src="images/cushion-leopard.jpg" alt="كوشن بنقشة الفهد من ديور" width="400" height="500" loading="lazy">
+            <h3>كوشن بنقشة الفهد</h3>
+            <p>إطلالة جريئة بتغطية خفيفة</p>
+          </li>
+          <li class="product" data-category="face">
+            <img src="images/face-body-foundation.jpg" alt="فاونديشن للوجه والجسم من ديور" width="400" height="500" loading="lazy">
+            <h3>فاونديشن للوجه والجسم</h3>
+            <p>قوام خفيف ومتساوي</p>
+          </li>
+          <li class="product" data-category="face">
+            <img src="images/powder-bow.jpg" alt="بودرة مضغوطة بفيونكة من ديور" width="400" height="500" loading="lazy">
+            <h3>بودرة مضغوطة بفيونكة</h3>
+            <p>لمسة نهائية ناعمة</p>
+          </li>
+          <li class="product" data-category="face">
+            <img src="images/foundation-swatch.jpg" alt="فاونديشن سائل من ديور" width="400" height="500" loading="lazy">
+            <h3>فاونديشن سائل</h3>
+            <p>لون متدرج وطبيعي</p>
+          </li>
+          <li class="product" data-category="cheeks">
+            <img src="images/bronzer.jpg" alt="برونزر من ديور" width="400" height="500" loading="lazy">
+            <h3>برونزر</h3>
+            <p>لإشراقة دافئة</p>
+          </li>
+          <li class="product" data-category="cheeks">
+            <img src="images/blush.jpg" alt="بلاشر Rosy Glow من ديور" width="400" height="500" loading="lazy">
+            <h3>بلاشر Rosy Glow</h3>
+            <p>لون وردي حيوي للخدود</p>
+          </li>
+          <li class="product" data-category="cheeks">
+            <img src="images/stick.jpg" alt="ستيك ملوّن من ديور" width="400" height="500" loading="lazy">
+            <h3>ستيك ملوّن</h3>
+            <p>تطبيق سريع بالأصابع</p>
+          </li>
+          <li class="product" data-category="lips">
+            <img src="images/lipstick.jpg" alt="روج ديور من ديور" width="400" height="500" loading="lazy">
+            <h3>روج ديور</h3>
+            <p>لون ناعم بلمسة ساتان</p>
+          </li>
+          <li class="product" data-category="lips">
+            <img src="images/lip-balm.jpg" alt="باوم للشفاه من ديور" width="400" height="500" loading="lazy">
+            <h3>باوم للشفاه</h3>
+            <p>ترطيب مع لمعة خفيفة</p>
+          </li>
+          <li class="product" data-category="lips">
+            <img src="images/lip-oil.jpg" alt="زيت الشفاه من ديور" width="400" height="500" loading="lazy">
+            <h3>زيت الشفاه</h3>
+            <p>شفاه لامعة وناعمة</p>
+          </li>
+          <li class="product" data-category="lips">
+            <img src="images/lip-gloss.jpg" alt="ملمّع شفاه من ديور" width="400" height="500" loading="lazy">
+            <h3>ملمّع شفاه</h3>
+            <p>لمعة تعطي حجماً للشفاه</p>
+          </li>
+          <li class="product" data-category="lips">
+            <img src="images/liquid-lipstick.jpg" alt="روج سائل من ديور" width="400" height="500" loading="lazy">
+            <h3>روج سائل</h3>
+            <p>ثبات لوقت أطول</p>
+          </li>
+          <li class="product" data-category="lips">
+            <img src="images/lip-butter.jpg" alt="Lip Glow Butter من ديور" width="400" height="500" loading="lazy">
+            <h3>Lip Glow Butter</h3>
+            <p>زبدة شفاه بلون عميق</p>
+          </li>
+          <li class="product" data-category="lips">
+            <img src="images/lip-tint.jpg" alt="تنت شفاه من ديور" width="400" height="500" loading="lazy">
+            <h3>تنت شفاه</h3>
+            <p>لون خفيف بلمسة طبيعية</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <p>مكياج ديور &ndash; شارع أربعين</p>
+      <p>الهاتف: <a href="tel:07812345678">07812345678</a></p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
